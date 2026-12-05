@@ -2,11 +2,12 @@
 <html>
 <head>
     <title>Save My Contact</title>
-    <link rel="stylesheet" href="c.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="container">
+
         <div class="emoji">👀</div>
 
         <h1>Hey, Status Viewer!</h1>
@@ -14,17 +15,36 @@
         <p>Have you saved my number yet?</p>
 
         <p class="message">
-            Don't miss my updates!
-            Save my contact and stay connected ❤️
+            Let's stay connected ❤️
         </p>
 
-        <button onclick="saveContact()">
+        <button onclick="showOptions()">
             📱 Save My Contact
         </button>
 
+        <div id="popup" class="popup">
+            <h3>Choose an option</h3>
+
+            <button onclick="messageMe()">
+                💬 Message me on WhatsApp
+            </button>
+
+            <button onclick="copyNumber()">
+                📋 Copy Phone Number
+            </button>
+
+            <p id="result"></p>
+
+            <button class="close" onclick="closePopup()">
+                Close
+            </button>
+        </div>
+
         <p class="footer">Stay Connected ✨</p>
+
     </div>
 
-    <script src="j.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
