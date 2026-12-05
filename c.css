@@ -11,13 +11,14 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
 .container {
     background: white;
-    width: 90%;
+    width: 100%;
     max-width: 380px;
-    padding: 40px 25px;
+    padding: 35px 25px;
     text-align: center;
     border-radius: 25px;
     box-shadow: 0 10px 30px #0005;
@@ -48,15 +49,34 @@ button {
     background: #168c60;
     color: white;
     border: none;
-    padding: 15px 25px;
+    padding: 14px 20px;
     border-radius: 30px;
-    font-size: 16px;
+    font-size: 15px;
     font-weight: bold;
     cursor: pointer;
+    width: 100%;
+    margin-top: 12px;
 }
 
 button:hover {
     background: #096b46;
+}
+
+.popup {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #f1f5f3;
+    border-radius: 18px;
+}
+
+.popup h3 {
+    color: #243b55;
+    margin-bottom: 12px;
+}
+
+.close {
+    background: #555;
 }
 
 .footer {
